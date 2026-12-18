@@ -32,6 +32,7 @@ export interface ProofStat {
 export interface SiteContent {
   SIGN_UP_URL: string;
   LOG_IN_URL: string;
+  WHATSAPP_GROUP_URL: string;
   SOCIALS: SocialLinks;
   TUTORIALS: Tutorial[];
   LEAD_MAGNET: {
@@ -51,6 +52,7 @@ export interface SiteContent {
 export const CONTENT: SiteContent = {
   SIGN_UP_URL: "https://app.eventspacepro.com/auth/signup",
   LOG_IN_URL: "https://app.eventspacepro.com/auth/login",
+  WHATSAPP_GROUP_URL: "https://chat.whatsapp.com/GPrddWcnNL87LErtoeYDig",
 
   // Social links shown as icons in the footer of every page.
   // Paste the full web address between the quote marks. Empty = icon hidden.

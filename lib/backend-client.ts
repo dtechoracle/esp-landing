@@ -20,6 +20,7 @@ export type WaitlistEntry = {
   role?: string;
   phone?: string;
   whatsappOn?: boolean;
+  feedbackGroupConsentAt?: string;
   createdAt?: string;
   updatedAt?: string;
 };
@@ -283,6 +284,10 @@ export async function fetchWaitlist(
       role: typeof e.role === "string" ? e.role : undefined,
       phone: typeof e.phone === "string" ? e.phone : undefined,
       whatsappOn: typeof e.whatsappOn === "boolean" ? e.whatsappOn : undefined,
+      feedbackGroupConsentAt:
+        typeof e.feedbackGroupConsentAt === "string"
+          ? e.feedbackGroupConsentAt
+          : undefined,
       createdAt:
         typeof e.createdAt === "string" ? e.createdAt : undefined,
       updatedAt:

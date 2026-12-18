@@ -110,9 +110,9 @@ export default function FaqSection() {
               >
                 form at the top of this page
               </a>{" "}
-              with your name, email and WhatsApp number, and you&apos;ll go straight to sign-up to create your
-              account in under a minute. The 2D editor and AI layout assistant are ready to use today, and 3D
-              arrives in early 2027.
+              with your name, email and WhatsApp number, and you&apos;ll be taken straight to our WhatsApp group
+              for early access members, where you can give feedback on how EventSpacePro works. The 2D editor
+              and AI layout assistant are ready to use today, and 3D arrives in early 2027.
             </div>
           </details>
         </div>

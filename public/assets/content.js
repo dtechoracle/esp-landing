@@ -8,6 +8,10 @@ var CONTENT = {
   SIGN_UP_URL: "https://app.eventspacepro.com/auth/signup",
   LOG_IN_URL:  "https://app.eventspacepro.com/auth/login",
 
+  // Where the "Get early access" form sends people once their details are saved:
+  // the WhatsApp group for early access members.
+  WHATSAPP_GROUP_URL: "https://chat.whatsapp.com/GPrddWcnNL87LErtoeYDig",
+
   // Social links shown as icons in the footer of every page.
   // Paste the full web address between the quote marks. Empty = icon hidden.
   SOCIALS: {

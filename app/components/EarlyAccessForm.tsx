@@ -359,9 +359,10 @@ export default function EarlyAccessForm() {
         setIsDuplicate(false);
         setIsSuccess(true);
 
-        const delay = 3500 + (whatsappOn ? 2500 : 0);
+        const groupUrl = CONTENT.WHATSAPP_GROUP_URL || CONTENT.SIGN_UP_URL;
+        const delay = 2500 + (whatsappOn ? 2500 : 0);
         setTimeout(() => {
-          window.location.href = CONTENT.SIGN_UP_URL;
+          window.location.href = groupUrl;
         }, delay);
       } else {
         const isDup = res.status === 409 || Boolean(res.isDuplicate);
@@ -610,7 +611,9 @@ export default function EarlyAccessForm() {
           <p className="form-hint" id="f-submit-hint" aria-live="polite" hidden={phoneOk}>
             Enter your WhatsApp number to continue.
           </p>
-          <p className="form-note">Early access is open. Create your account in under a minute.</p>
+          <p className="form-note">
+            Early access is open. Next, you&apos;ll join our WhatsApp group for early access members.
+          </p>
         </form>
       ) : (
         <div className="success" id="ea-success" aria-live="polite">
@@ -619,13 +622,15 @@ export default function EarlyAccessForm() {
               <use href="#i-check" />
             </svg>
           </div>
-          <h3 id="success-title">You&apos;re in!</h3>
-          <p id="success-msg">
-            We&apos;ve reserved your spot and sent the website &amp; app access link to your email. Taking you to create your account…
-          </p>
+          <h3 id="success-title">You&apos;re in.</h3>
+          <p id="success-msg">Taking you to our WhatsApp group for early access members…</p>
           <div className="actions">
-            <a className="btn btn-primary btn-lg btn-block js-signup" href={CONTENT.SIGN_UP_URL}>
-              Continue to sign-up
+            <a
+              className="btn btn-primary btn-lg btn-block"
+              id="wa-group-btn"
+              href={CONTENT.WHATSAPP_GROUP_URL || CONTENT.SIGN_UP_URL}
+            >
+              Join the WhatsApp group
             </a>
             {whatsappOn && CONTENT.SOCIALS.whatsapp && (
               <a
@@ -638,6 +643,13 @@ export default function EarlyAccessForm() {
                 Join the WhatsApp channel
               </a>
             )}
+            <a
+              className="text-link js-signup"
+              href={CONTENT.SIGN_UP_URL}
+              style={{ textAlign: "center", marginTop: 4 }}
+            >
+              Continue to sign-up instead
+            </a>
           </div>
         </div>
       )}

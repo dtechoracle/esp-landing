@@ -15,7 +15,7 @@ export async function POST(req: Request) {
     );
   }
 
-  const { email, firstName, lastName, role, phone, whatsappOn } = body || {};
+  const { email, firstName, lastName, role, phone, whatsappOn, feedbackGroupConsentAt } = body || {};
 
   // Validation
   const cleanEmail = typeof email === "string" ? email.trim().toLowerCase() : "";
@@ -65,7 +65,10 @@ export async function POST(req: Request) {
     role: cleanRole,
     phone: cleanPhone,
     whatsappOn: Boolean(whatsappOn),
-    feedbackGroupConsentAt: new Date().toISOString(),
+    feedbackGroupConsentAt:
+      typeof feedbackGroupConsentAt === "string" && feedbackGroupConsentAt.trim()
+        ? feedbackGroupConsentAt.trim()
+        : new Date().toISOString(),
   };
 
   let backendRes: Response;
