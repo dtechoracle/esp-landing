@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useRef, useEffect, useMemo } from "react";
+import { Fragment, useState, useRef, useEffect, useMemo } from "react";
 import { CONTENT } from "@/content/site";
 import { waitlistSignup } from "@/lib/backend-client";
 
@@ -244,7 +244,7 @@ export default function EarlyAccessForm() {
     );
   }, [searchQuery, sortedCountries]);
 
-  // Handle outside click to close picker
+  // Handle outside click to close picker & focus/scroll selected country
   useEffect(() => {
     function handleClickOutside(e: MouseEvent) {
       if (pickerRef.current && !pickerRef.current.contains(e.target as Node)) {
@@ -253,6 +253,16 @@ export default function EarlyAccessForm() {
     }
     if (pickerOpen) {
       document.addEventListener("pointerdown", handleClickOutside);
+      const selectedIdx = filteredCountries.findIndex((c) => c[0] === selectedCountry[0]);
+      if (selectedIdx >= 0) {
+        setActiveIndex(selectedIdx);
+        requestAnimationFrame(() => {
+          const el = listRef.current?.querySelector(`li[data-i="${selectedIdx}"]`) as HTMLElement | null;
+          if (el && listRef.current) {
+            listRef.current.scrollTop = Math.max(0, el.offsetTop - 60);
+          }
+        });
+      }
       if (searchInputRef.current) {
         searchInputRef.current.focus({ preventScroll: true });
       }
@@ -260,21 +270,33 @@ export default function EarlyAccessForm() {
     return () => {
       document.removeEventListener("pointerdown", handleClickOutside);
     };
-  }, [pickerOpen]);
+  }, [pickerOpen]); // eslint-disable-line react-hooks/exhaustive-deps
 
   function handleSelectCountry(country: CountryTuple) {
     setSelectedCountry(country);
     setPickerOpen(false);
     setSearchQuery("");
+    document.getElementById("f-phone")?.focus();
+  }
+
+  function scrollActiveIntoView(nextIndex: number) {
+    requestAnimationFrame(() => {
+      const el = listRef.current?.querySelector(`li[data-i="${nextIndex}"]`) as HTMLElement | null;
+      el?.scrollIntoView({ block: "nearest" });
+    });
   }
 
   function handlePickerKeyDown(e: React.KeyboardEvent) {
     if (e.key === "ArrowDown") {
       e.preventDefault();
-      setActiveIndex((prev) => Math.min(filteredCountries.length - 1, prev + 1));
+      const next = Math.min(filteredCountries.length - 1, activeIndex + 1);
+      setActiveIndex(next);
+      scrollActiveIntoView(next);
     } else if (e.key === "ArrowUp") {
       e.preventDefault();
-      setActiveIndex((prev) => Math.max(0, prev - 1));
+      const next = Math.max(0, activeIndex - 1);
+      setActiveIndex(next);
+      scrollActiveIntoView(next);
     } else if (e.key === "Enter") {
       e.preventDefault();
       if (filteredCountries[activeIndex]) {
@@ -282,8 +304,13 @@ export default function EarlyAccessForm() {
       }
     } else if (e.key === "Escape" || e.key === "Tab") {
       setPickerOpen(false);
+      if (e.key === "Escape") {
+        document.getElementById("cc-btn")?.focus();
+      }
     }
   }
+
+  const phoneOk = PHONE_RE.test(phone.trim());
 
   async function handleSubmit(e: React.FormEvent) {
     e.preventDefault();
@@ -490,10 +517,17 @@ export default function EarlyAccessForm() {
                       role="combobox"
                       aria-controls="cc-list"
                       aria-expanded="true"
+                      aria-autocomplete="list"
+                      aria-activedescendant={
+                        filteredCountries[activeIndex]
+                          ? `cc-opt-${filteredCountries[activeIndex][0]}`
+                          : undefined
+                      }
                       value={searchQuery}
                       onChange={(e) => {
                         setSearchQuery(e.target.value);
                         setActiveIndex(0);
+                        if (listRef.current) listRef.current.scrollTop = 0;
                       }}
                       onKeyDown={handlePickerKeyDown}
                     />
@@ -509,11 +543,12 @@ export default function EarlyAccessForm() {
                         const isSelected = c[0] === selectedCountry[0];
                         const isActive = i === activeIndex;
                         return (
-                          <span key={c[0]}>
+                          <Fragment key={c[0]}>
                             {isSep && <li className="cc-sep" role="presentation" />}
                             <li
                               role="option"
                               id={`cc-opt-${c[0]}`}
+                              data-i={i}
                               aria-selected={isSelected}
                               className={isActive ? "active" : ""}
                               onClick={() => handleSelectCountry(c)}
@@ -526,7 +561,7 @@ export default function EarlyAccessForm() {
                               <span className="cc-name">{c[2]}</span>
                               <span className="cc-dial">{c[1]}</span>
                             </li>
-                          </span>
+                          </Fragment>
                         );
                       })
                     )}
@@ -564,9 +599,17 @@ export default function EarlyAccessForm() {
               )}
             </div>
           )}
-          <button className="btn btn-primary btn-lg btn-block" type="submit" id="f-submit" disabled={isSubmitting}>
+          <button
+            className={`btn btn-primary btn-lg btn-block${isSubmitting ? " is-sending" : ""}`}
+            type="submit"
+            id="f-submit"
+            disabled={isSubmitting || !phoneOk}
+          >
             {isSubmitting ? "Sending…" : "Get early access"}
           </button>
+          <p className="form-hint" id="f-submit-hint" aria-live="polite" hidden={phoneOk}>
+            Enter your WhatsApp number to continue.
+          </p>
           <p className="form-note">Early access is open. Create your account in under a minute.</p>
         </form>
       ) : (

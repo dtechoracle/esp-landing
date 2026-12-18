@@ -12,7 +12,7 @@ export default function FeaturesSection() {
               Available now, plus what comes next.
             </h2>
           </div>
-          <div className="feature-grid" style={{ gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))" }}>
+          <div className="feature-grid">
             <article className="card">
               <div className="ic">
                 <svg width="20" height="20">

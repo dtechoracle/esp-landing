@@ -165,12 +165,12 @@ export default function AssistantSection() {
           <div className="chat" aria-label="Example conversation with the AI layout assistant" role="img">
             <div className="chat-top">
               <h3>Hello there.</h3>
-              <span className="chat-new">✨ New chat</span>
+              <span className="chat-new">↻ New chat</span>
             </div>
             <div className="chat-body" ref={bodyRef}>
               {messages.map((m, i) => (
                 <div key={i} className={`msg ${m.who === "me" ? "me" : ""}`}>
-                  <span className="who">{m.who === "me" ? "You" : "AI assistant"}</span>
+                  <span className="who">{m.who === "me" ? "You" : "EventSpacePro AI"}</span>
                   <div className="bubble">{m.text}</div>
                 </div>
               ))}

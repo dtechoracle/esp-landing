@@ -235,9 +235,30 @@ p {
   filter: brightness(1.07);
 }
 
-.btn-primary[disabled] {
-  opacity: 0.7;
+.btn-primary:disabled {
+  background: #c5cedc;
+  border-color: #c5cedc;
+  color: #fff;
+  box-shadow: none;
+  cursor: not-allowed;
+  filter: none;
+  transform: none;
+}
+
+.btn-primary.is-sending,
+.btn-primary.is-sending:disabled {
+  background: var(--blue);
+  border-color: #00468a;
+  opacity: 0.75;
   cursor: progress;
+}
+
+.form-hint {
+  font-size: 13px;
+  font-weight: 500;
+  color: #556074;
+  text-align: center;
+  margin-top: 10px;
 }
 
 .btn-ghost {
@@ -1630,6 +1651,12 @@ select.input {
 .stat span {
   font-size: 14.5px;
   color: var(--muted);
+}
+
+.slot-preview .quote,
+.slot-preview .stat {
+  outline: 2px dashed #0056a966;
+  outline-offset: -6px;
 }
 
 /* ---------- Roles ---------- */

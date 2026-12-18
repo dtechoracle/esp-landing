@@ -47,7 +47,11 @@ export default function ProofSection() {
       : [];
 
   return (
-    <section className="section" id="proof" aria-labelledby="proof-title">
+    <section
+      className={`section${showSlots && testimonials.length === 0 && stats.length === 0 ? " slot-preview" : ""}`}
+      id="proof"
+      aria-labelledby="proof-title"
+    >
       <div className="wrap">
         <div className="section-head center">
           <span className="eyebrow">In their words</span>
