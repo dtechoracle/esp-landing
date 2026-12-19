@@ -138,6 +138,12 @@ export default function HowItWorksSection() {
                   <rect x="152.5" y="114.5" width="7" height="7" rx="1.5" fill="#3B82F6" stroke="#fff" strokeWidth="1.6" />
                   <rect x="208.5" y="114.5" width="7" height="7" rx="1.5" fill="#3B82F6" stroke="#fff" strokeWidth="1.6" />
                 </g>
+                <text x="50" y="84" textAnchor="middle" dominantBaseline="central" fontSize="8" className="tnum">1</text>
+                <text x="118" y="84" textAnchor="middle" dominantBaseline="central" fontSize="8" className="tnum">2</text>
+                <text x="250" y="84" textAnchor="middle" dominantBaseline="central" fontSize="8" className="tnum">4</text>
+                <text x="84" y="140" textAnchor="middle" dominantBaseline="central" fontSize="8" className="tnum">5</text>
+                <text x="216" y="140" textAnchor="middle" dominantBaseline="central" fontSize="8" className="tnum">6</text>
+                <text x="184" y="90" textAnchor="middle" dominantBaseline="central" fontSize="8" className="tnum">3</text>
               </svg>
             </div>
             <span className="how-num">3</span>

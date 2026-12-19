@@ -2,12 +2,9 @@ const TOKEN_KEY = "esp_admin_token";
 
 /** Base URL of the backend, supplied at build time by the deployment environment. */
 export function backendBaseUrl(): string {
-  const baseUrl = process.env.NEXT_PUBLIC_BACKEND_BASE_URL?.trim();
-  if (!baseUrl) {
-    throw new Error(
-      "NEXT_PUBLIC_BACKEND_BASE_URL is required to contact the backend."
-    );
-  }
+  const baseUrl =
+    process.env.NEXT_PUBLIC_BACKEND_BASE_URL?.trim() ||
+    "https://eventspacepro-backend.onrender.com";
   return baseUrl.replace(/\/$/, "");
 }
 

@@ -1513,6 +1513,12 @@ select.input {
   letter-spacing: 0.06em;
 }
 
+.canvas-svg text.tnum {
+  fill: #33405a;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+
 .how-visual.canvas {
   padding: 12px;
 }

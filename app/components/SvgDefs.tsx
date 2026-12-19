@@ -114,95 +114,21 @@ export default function SvgDefs() {
         </defs>
       </svg>
 
-      {/* Real EventSpacePro editor asset (10 seater round table), simplified */}
+      {/* 10-seater round table symbol matching the editor's small-scale rendering */}
       <svg width="0" height="0" style={{ position: "absolute" }} aria-hidden="true">
         <defs>
-          <symbol id="a-round10" viewBox="-3.053 -2707.223 2710.017 2717.6">
-            <g transform="matrix(1 0 0 -1 -8279.242 4691.04)">
-              <circle vectorEffect="non-scaling-stroke" cx="9631" cy="6039" r="850" />
-              <g>
-                <path
-                  vectorEffect="non-scaling-stroke"
-                  d="M10971 6252a217 217 0 0 1 -86 -18 1181 1181 0 0 0 -354 -131 22 22 0 0 0 -5 24 12 12 0 0 1 -2 9 481 481 0 0 0 -20 50l-40 124 -40 124a481 481 0 0 0 -13 53 12 12 0 0 1 -3 8 22 22 0 0 0 -10 22 1181 1181 0 0 0 364 102 217 217 0 0 1 80 36 13 13 0 0 0 22 -4l124 -382a13 13 0 0 0 -15 -16Z"
-                />
-                <path
-                  vectorEffect="non-scaling-stroke"
-                  d="M9843 7379a217 217 0 0 1 -10 -87 1181 1181 0 0 0 16 -377 22 22 0 0 0 -24 3 12 12 0 0 1 -9 1 481 481 0 0 0 -54 -4h-260a481 481 0 0 0 -54 4 12 12 0 0 1 -9 -1 22 22 0 0 0 -24 -3 1181 1181 0 0 0 16 377 217 217 0 0 1 -10 87 13 13 0 0 0 11 19h402a13 13 0 0 0 11 -19Z"
-                />
-                <path
-                  vectorEffect="non-scaling-stroke"
-                  d="M8714 6252a217 217 0 0 1 86 -18 1181 1181 0 0 0 354 -131 22 22 0 0 0 5 24 12 12 0 0 1 2 9 481 481 0 0 0 20 50l40 124 40 124a481 481 0 0 0 13 53 12 12 0 0 1 3 8 22 22 0 0 0 10 22 1181 1181 0 0 0 -364 102 217 217 0 0 1 -80 36 13 13 0 0 0 -22 -4l-124 -382a13 13 0 0 0 15 -16Z"
-                />
-                <path
-                  vectorEffect="non-scaling-stroke"
-                  d="M8412 5450a217 217 0 0 1 80 36 1181 1181 0 0 0 364 102 22 22 0 0 0 -10 22 12 12 0 0 1 -3 8 481 481 0 0 0 -13 53l-40 124 -40 124a481 481 0 0 0 -20 50 12 12 0 0 1 -2 9 22 22 0 0 0 -5 24 1181 1181 0 0 0 -354 -131 217 217 0 0 1 -86 -18 13 13 0 0 0 -15 -16l124 -382a13 13 0 0 0 22 -4"
-                />
-                <path vectorEffect="non-scaling-stroke" d="M8419 5453a241 241 0 0 1 82 35" />
-                <path vectorEffect="non-scaling-stroke" d="M8435 5463a317 317 0 0 1 80 42" />
-                <path vectorEffect="non-scaling-stroke" d="M8413 5821a317 317 0 0 1 -90 -14" />
-                <path vectorEffect="non-scaling-stroke" d="M8392 5826a241 241 0 0 1 -87 -20" />
-                <path vectorEffect="non-scaling-stroke" d="m8445 5656 33 -102" />
-                <path vectorEffect="non-scaling-stroke" d="M8860 5588a1154 1154 0 0 1 -355 -99" />
-                <path vectorEffect="non-scaling-stroke" d="M8539 5493a98 98 0 0 1 -61 62" />
-                <path vectorEffect="non-scaling-stroke" d="M8860 5588a12 12 0 0 1 -3 8" />
-                <path vectorEffect="non-scaling-stroke" d="m8856 5597 -18 -8" />
-                <path vectorEffect="non-scaling-stroke" d="m8838 5589 7 -7" />
-                <path vectorEffect="non-scaling-stroke" d="m8838 5589 3 -9" />
-                <path vectorEffect="non-scaling-stroke" d="m8724 5942 -3 9" />
-                <path vectorEffect="non-scaling-stroke" d="m8724 5942 1 10" />
-                <path vectorEffect="non-scaling-stroke" d="m8743 5947 -19 -4" />
-                <path vectorEffect="non-scaling-stroke" d="M8743 5947a12 12 0 0 1 -2 9" />
-                <path vectorEffect="non-scaling-stroke" d="M8412 5758a98 98 0 0 1 13 86" />
-                <path vectorEffect="non-scaling-stroke" d="M8394 5827a1154 1154 0 0 1 346 128" />
-                <path vectorEffect="non-scaling-stroke" d="m8441 5653 33 -102" />
-                <path vectorEffect="non-scaling-stroke" d="m8363 5628 -57 174" />
-                <path vectorEffect="non-scaling-stroke" d="m8355 5625 -57 175" />
-                <path vectorEffect="non-scaling-stroke" d="M8301 5803a2 2 0 0 1 -3 -3" />
-                <path vectorEffect="non-scaling-stroke" d="M8307 5803a1 1 0 0 1 -1 -1" />
-                <path vectorEffect="non-scaling-stroke" d="m8364 5628 -57 174" />
-                <path vectorEffect="non-scaling-stroke" d="M8307 5803a0 0 0 0 1 0 -1" />
-                <path vectorEffect="non-scaling-stroke" d="M8420 5453a0 0 0 0 1 1 0" />
-                <path vectorEffect="non-scaling-stroke" d="m8364 5628 57 -174" />
-                <path vectorEffect="non-scaling-stroke" d="M8419 5453a1 1 0 0 1 1 0" />
-                <path vectorEffect="non-scaling-stroke" d="M8412 5450a2 2 0 0 1 4 -1" />
-                <path vectorEffect="non-scaling-stroke" d="m8355 5625 57 -175" />
-                <path vectorEffect="non-scaling-stroke" d="m8363 5628 57 -174" />
-                <path
-                  vectorEffect="non-scaling-stroke"
-                  d="M10840 5424a217 217 0 0 1 -80 36 1181 1181 0 0 0 -364 102 22 22 0 0 0 10 22 12 12 0 0 1 3 8 481 481 0 0 0 13 53l40 124 40 124a481 481 0 0 0 20 50 12 12 0 0 1 2 9 22 22 0 0 0 5 24 1181 1181 0 0 0 354 -131 217 217 0 0 1 86 -18 13 13 0 0 0 15 -16l-124 -382a13 13 0 0 0 -22 -4"
-                />
-                <path vectorEffect="non-scaling-stroke" d="M10847 5449a241 241 0 0 1 -82 35" />
-                <path vectorEffect="non-scaling-stroke" d="M10831 5459a317 317 0 0 1 -80 42" />
-                <path vectorEffect="non-scaling-stroke" d="M10853 5817a317 317 0 0 1 90 -14" />
-                <path vectorEffect="non-scaling-stroke" d="M10874 5822a241 241 0 0 1 87 -20" />
-                <path vectorEffect="non-scaling-stroke" d="m10821 5652 -33 -102" />
-                <path vectorEffect="non-scaling-stroke" d="M10406 5584a1154 1154 0 0 1 355 -99" />
-                <path vectorEffect="non-scaling-stroke" d="M10727 5489a98 98 0 0 1 61 62" />
-                <path vectorEffect="non-scaling-stroke" d="M10406 5584a12 12 0 0 1 3 8" />
-                <path vectorEffect="non-scaling-stroke" d="m10410 5593 18 -8" />
-                <path vectorEffect="non-scaling-stroke" d="m10428 5585 -7 -7" />
-                <path vectorEffect="non-scaling-stroke" d="m10428 5585 -3 -9" />
-                <path vectorEffect="non-scaling-stroke" d="m10542 5938 3 9" />
-                <path vectorEffect="non-scaling-stroke" d="m10542 5938 -1 10" />
-                <path vectorEffect="non-scaling-stroke" d="m10523 5943 19 -4" />
-                <path vectorEffect="non-scaling-stroke" d="M10523 5943a12 12 0 0 1 2 9" />
-                <path vectorEffect="non-scaling-stroke" d="M10854 5754a98 98 0 0 1 -13 86" />
-                <path vectorEffect="non-scaling-stroke" d="M10872 5823a1154 1154 0 0 1 -346 128" />
-                <path vectorEffect="non-scaling-stroke" d="m10821 5652 33 102" />
-                <path vectorEffect="non-scaling-stroke" d="m10899 5627 -57 -174" />
-                <path vectorEffect="non-scaling-stroke" d="m10907 5625 -57 -175" />
-                <path vectorEffect="non-scaling-stroke" d="M10847 5449a2 2 0 0 1 4 1" />
-                <path vectorEffect="non-scaling-stroke" d="M10842 5452a1 1 0 0 1 1 0" />
-                <path vectorEffect="non-scaling-stroke" d="m10899 5627 -57 -174" />
-                <path vectorEffect="non-scaling-stroke" d="M10841 5452a0 0 0 0 1 1 0" />
-                <path vectorEffect="non-scaling-stroke" d="M10955 5802a0 0 0 0 1 0 1" />
-                <path vectorEffect="non-scaling-stroke" d="m10899 5627 57 174" />
-                <path vectorEffect="non-scaling-stroke" d="M10956 5801a1 1 0 0 1 -1 1" />
-                <path vectorEffect="non-scaling-stroke" d="M10964 5799a2 2 0 0 1 -3 3" />
-                <path vectorEffect="non-scaling-stroke" d="m10907 5625 57 175" />
-                <path vectorEffect="non-scaling-stroke" d="m10899 5627 57 174" />
-              </g>
-            </g>
+          <symbol id="a-round10" viewBox="0 0 100 100">
+            <circle vectorEffect="non-scaling-stroke" cx="50" cy="50" r="27" />
+            <rect vectorEffect="non-scaling-stroke" x="43" y="7" width="14" height="10" rx="2.6" transform="rotate(0 50 50)" />
+            <rect vectorEffect="non-scaling-stroke" x="43" y="7" width="14" height="10" rx="2.6" transform="rotate(36 50 50)" />
+            <rect vectorEffect="non-scaling-stroke" x="43" y="7" width="14" height="10" rx="2.6" transform="rotate(72 50 50)" />
+            <rect vectorEffect="non-scaling-stroke" x="43" y="7" width="14" height="10" rx="2.6" transform="rotate(108 50 50)" />
+            <rect vectorEffect="non-scaling-stroke" x="43" y="7" width="14" height="10" rx="2.6" transform="rotate(144 50 50)" />
+            <rect vectorEffect="non-scaling-stroke" x="43" y="7" width="14" height="10" rx="2.6" transform="rotate(180 50 50)" />
+            <rect vectorEffect="non-scaling-stroke" x="43" y="7" width="14" height="10" rx="2.6" transform="rotate(216 50 50)" />
+            <rect vectorEffect="non-scaling-stroke" x="43" y="7" width="14" height="10" rx="2.6" transform="rotate(252 50 50)" />
+            <rect vectorEffect="non-scaling-stroke" x="43" y="7" width="14" height="10" rx="2.6" transform="rotate(288 50 50)" />
+            <rect vectorEffect="non-scaling-stroke" x="43" y="7" width="14" height="10" rx="2.6" transform="rotate(324 50 50)" />
           </symbol>
           <pattern id="p-grid" width="12" height="12" patternUnits="userSpaceOnUse">
             <path d="M12 0H0V12" fill="none" stroke="#0056a91c" strokeWidth="1" />
